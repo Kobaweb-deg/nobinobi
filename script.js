@@ -28,7 +28,7 @@ function closePromo() {
   document.body.classList.remove("promo-open");
 }
 
-if (promoModal) {
+if (promoModal && !promoModal.hasAttribute("hidden")) {
   document.body.classList.add("promo-open");
   window.setTimeout(() => {
     promoModal.classList.add("is-ready");
