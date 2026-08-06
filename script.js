@@ -1,5 +1,7 @@
 const root = document.documentElement;
 const reveals = document.querySelectorAll(".reveal");
+const promoModal = document.querySelector("#halloween-promo");
+const promoCloseButtons = document.querySelectorAll("[data-promo-close]");
 
 function clamp(value, min, max) {
   return Math.min(Math.max(value, min), max);
@@ -19,6 +21,22 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: .22 });
 
 reveals.forEach((el) => observer.observe(el));
+
+function closePromo() {
+  if (!promoModal) return;
+  promoModal.setAttribute("hidden", "");
+  document.body.classList.remove("promo-open");
+}
+
+if (promoModal) {
+  document.body.classList.add("promo-open");
+  promoCloseButtons.forEach((button) => button.addEventListener("click", closePromo));
+  window.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !promoModal.hasAttribute("hidden")) {
+      closePromo();
+    }
+  });
+}
 
 const menuButton = document.querySelector(".down-caret");
 const menuMore = document.querySelector("#menu-more");
