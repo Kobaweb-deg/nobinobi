@@ -30,6 +30,9 @@ function closePromo() {
 
 if (promoModal) {
   document.body.classList.add("promo-open");
+  window.setTimeout(() => {
+    promoModal.classList.add("is-ready");
+  }, 1700);
   promoCloseButtons.forEach((button) => button.addEventListener("click", closePromo));
   window.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !promoModal.hasAttribute("hidden")) {
