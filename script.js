@@ -32,7 +32,7 @@ if (promoModal && !promoModal.hasAttribute("hidden")) {
   document.body.classList.add("promo-open");
   window.setTimeout(() => {
     promoModal.classList.add("is-ready");
-  }, 1700);
+  }, 2600);
   promoCloseButtons.forEach((button) => button.addEventListener("click", closePromo));
   window.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !promoModal.hasAttribute("hidden")) {

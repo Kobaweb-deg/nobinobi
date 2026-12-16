@@ -9,9 +9,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Patrick+Hand&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=halloween-arch4">
+  <link rel="stylesheet" href="opening.css">
+  <script src="opening.js" defer></script>
 </head>
 <body>
+  <button class="opening" type="button" aria-label="オープニングをスキップ" hidden>
+    <span class="baking-scene" aria-hidden="true">
+      <span class="baking-aperture">
+        <span class="baking-tray">
+          <img class="baking-raw" src="assets/promotions/opening-sketch-dough.png" alt="" fetchpriority="high">
+          <img class="baking-golden" src="assets/promotions/opening-sketch-baked.png" alt="" fetchpriority="high">
+        </span>
+        <span class="baking-shutter"><span class="oven-sketch-dials"><i></i><i></i></span></span>
+      </span>
+    </span>
+    <span class="opening-skip">Skip</span>
+  </button>
   <header class="site-header">
     <a href="#top" class="logo-link"><img src="assets/logos/nobinobi-wide.png" alt="nobinobi foods"></a>
     <nav>
@@ -34,19 +48,31 @@
       <div class="promo-intro" aria-hidden="true">
         <div class="intro-scene">
           <p class="intro-arch" aria-label="Trick or Treat">
-            <span style="--i:-6">T</span>
-            <span style="--i:-5">r</span>
-            <span style="--i:-4">i</span>
-            <span style="--i:-3">c</span>
-            <span style="--i:-2">k</span>
-            <span style="--i:-1">o</span>
-            <span style="--i:0">r</span>
-            <span style="--i:1">T</span>
-            <span style="--i:2">r</span>
-            <span style="--i:3">e</span>
-            <span style="--i:4">a</span>
-            <span style="--i:5">t</span>
+            <span>/</span>
+            <span>T</span>
+            <span>r</span>
+            <span>i</span>
+            <span>c</span>
+            <span>k</span>
+            <span>o</span>
+            <span>r</span>
+            <span>T</span>
+            <span>r</span>
+            <span>e</span>
+            <span>a</span>
+            <span>t</span>
+            <span>/</span>
           </p>
+          <span class="intro-bat intro-bat--left"></span>
+          <span class="intro-bat intro-bat--right"></span>
+          <span class="intro-star intro-star--one"></span>
+          <span class="intro-star intro-star--two"></span>
+          <span class="intro-star intro-star--three"></span>
+          <span class="intro-candy intro-candy--left"></span>
+          <span class="intro-candy intro-candy--right"></span>
+          <span class="intro-dot intro-dot--one"></span>
+          <span class="intro-dot intro-dot--two"></span>
+          <span class="intro-mark intro-mark--one"></span>
           <img src="assets/promotions/halloween-mascot-transparent.png" alt="">
         </div>
       </div>
@@ -88,7 +114,8 @@
 
   <main id="top">
     <section class="hero">
-      <div class="hero-copy">
+      <img class="hero-photo legacy-opening-photo" src="assets/backgrounds/allstar-hero.jpg" alt="のびのびフーズの焼き菓子" fetchpriority="high">
+      <div class="hero-copy" id="welcome">
         <p>Welcome to</p>
         <h1>Nobinobi Foods</h1>
       </div>
