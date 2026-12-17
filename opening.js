@@ -23,7 +23,7 @@ if (reducedMotion.matches || window.location.hash) {
   document.body.classList.add("opening-active");
   opening.hidden = false;
   openingContent.forEach(element => element.inert = true);
-  openingTimer = window.setTimeout(() => finishOpening(), 6800);
+  openingTimer = window.setTimeout(() => finishOpening(), 8500);
 }
 opening.addEventListener("click", () => finishOpening(true));
 window.addEventListener("keydown", event => {
